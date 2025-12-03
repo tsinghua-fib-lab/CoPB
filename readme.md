@@ -7,6 +7,8 @@
 
 **:heart: Implementation of the "Generating Realistic Human Mobility Data with Hybrid Large Language Model Agent".** 
 
+**Accepted by KDD 2026 Datasets and Benchmark Track August.**
+
 
 
 ### :hammer:Environment Setup:
